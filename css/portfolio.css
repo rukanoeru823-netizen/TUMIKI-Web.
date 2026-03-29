@@ -1,0 +1,109 @@
+/* portfolio */
+
+.portfolio {
+  padding: 25px 0;
+  font-family: "游明朝", "Yu Mincho", serif;
+  color: #707070;
+}
+
+.portfolio-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.portfolio-image {
+  width: 85%;
+  margin: auto;
+}
+
+.portfolio h1 {
+  font-size: 35px;
+  position: relative;
+  background: url("../img/hero-img.png") no-repeat center/cover;
+  padding: 80px 20px;
+  text-align: center;
+  color: #ffffff;
+  z-index: 1;
+  letter-spacing: 2px;
+}
+
+.portfolio h1::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: -1;
+}
+
+.portfolio h2 {
+  margin: 25px 0 25px 0;
+}
+
+.portfolio section h3 {
+  text-align: left;
+  padding: 15px 0;
+  font-size: 17px;
+  color: #2484E3;
+}
+
+.portfolio section p {
+  text-align: left;
+  /* font-size: 12px; */
+}
+
+.portfolio section .portfolio-text {
+  display: block;
+  padding: 15px 0 0;
+  /* font-size: 15px; */
+}
+
+/* current */
+
+.current {
+  padding: 25px 0 50px;
+  font-family: "游明朝";
+
+}
+
+.current ul {
+  display: flex;
+  justify-content: center;
+}
+
+.current li {
+  width: 30px;
+  text-align: center;
+}
+
+.current a {
+  width: 100%;
+  color: #707070;
+  transition: opacity .4s;
+}
+
+.current a:hover {
+  opacity: .6;
+}
+
+@media (min-width: 760px) {
+
+  /* portfolio */
+
+  .portfolio section p {
+    font-size: 12px;
+  }
+
+  .portfolio section .portfolio-text {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 960px) {
+
+  /* portfolio */
+
+  .portfolio section p {
+    font-size: 15px;
+  }
+}
